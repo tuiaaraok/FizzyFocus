@@ -31,7 +31,6 @@ void main() async {
     HiveBoxes.monitoringConditionsModel,
   );
   await Hive.openBox<ProgressModel>(HiveBoxes.progressModel);
-
   await _initializeRemoteConfig().then((onValue) {
     runApp(MyApp(link: onValue));
   });
